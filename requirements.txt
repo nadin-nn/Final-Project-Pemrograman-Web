@@ -1,5 +1,6 @@
 streamlit
 pandas
 geopandas
-plotly.express
-io
+pyogrio
+shapely
+plotly
