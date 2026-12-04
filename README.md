@@ -1,6 +1,6 @@
 # Final-Project-Pemrograman-Web
 
-Kelompok D
+Kelompok 1
 1. Yudalaga Satriaji
 2. Safira Aulia
 3. Aisha Nadin D.
